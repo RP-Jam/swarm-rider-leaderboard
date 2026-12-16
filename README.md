@@ -25,7 +25,7 @@ One coding agent kept busy all working hours uses about 1 to 2B tokens a month, 
 <!-- board:start -->
 ### December 2026
 
-_Updated 2026-12-15._
+_Updated 2026-12-16._
 
 | # | Rider | Tokens | Level | Tools |
 |--:|---|--:|---|---|
