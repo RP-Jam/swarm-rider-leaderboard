@@ -10,7 +10,7 @@ _Updated 2026-12-16._
 |--:|---|--:|---|---|
 | 1 | [titojankowski](https://github.com/titojankowski) | 17.3B | Squad Rider | claude-code agy |
 | 2 | [jcnossen](https://github.com/jcnossen) | 10.8B | Squad Rider | claude-code agy codex |
-| 3 | [RP-Jam](https://github.com/RP-Jam) | 824.1M | Tadpole Rider | claude-code codex |
+| 3 | [RP-Jam](https://github.com/RP-Jam) | 904.7M | Tadpole Rider | claude-code codex |
 | 4 | [eugeneotto](https://github.com/eugeneotto) | 1.3M | Tadpole Rider | codex |
 
 Paste this in a terminal to join. Your number updates by itself.
