@@ -4,12 +4,12 @@ AI coding tokens burned in December 2026: Claude Code, Claude Cowork, Codex, Cur
 
 ### December 2026
 
-_Updated 2026-12-17._
+_Updated 2026-12-18._
 
 | # | Rider | Tokens | Level | Tools |
 |--:|---|--:|---|---|
 | 1 | [titojankowski](https://github.com/titojankowski) | 19.9B | Squad Rider | agy claude-code |
-| 2 | [jcnossen](https://github.com/jcnossen) | 11.2B | Squad Rider | claude-code agy codex |
+| 2 | [jcnossen](https://github.com/jcnossen) | 11.5B | Squad Rider | claude-code agy codex |
 | 3 | [RP-Jam](https://github.com/RP-Jam) | 1B | Tadpole Rider | claude-code codex |
 | 4 | [eugeneotto](https://github.com/eugeneotto) | 1.3M | Tadpole Rider | codex |
 
