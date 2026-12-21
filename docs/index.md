@@ -8,7 +8,7 @@ _Updated 2026-12-21._
 
 | # | Rider | Tokens | Level | Tools |
 |--:|---|--:|---|---|
-| 1 | [titojankowski](https://github.com/titojankowski) | 21.2B | Squad Rider | claude-code agy |
+| 1 | [titojankowski](https://github.com/titojankowski) | 21.7B | Squad Rider | agy claude-code |
 | 2 | [jcnossen](https://github.com/jcnossen) | 12.3B | Squad Rider | claude-code agy codex |
 | 3 | [RP-Jam](https://github.com/RP-Jam) | 1.1B | Tadpole Rider | claude-code codex |
 | 4 | [eugeneotto](https://github.com/eugeneotto) | 1.3M | Tadpole Rider | codex |

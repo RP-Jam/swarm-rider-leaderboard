@@ -36,12 +36,12 @@
     {
       "handle": "RP-Jam",
       "month": "2026-12",
-      "total_tokens": 1099268284,
-      "input_tokens": 159100,
-      "output_tokens": 7379018,
-      "cache_creation_input_tokens": 65899637,
-      "cache_read_input_tokens": 1025830529,
-      "messages": 6344,
+      "total_tokens": 1123097768,
+      "input_tokens": 159330,
+      "output_tokens": 7460228,
+      "cache_creation_input_tokens": 66220354,
+      "cache_read_input_tokens": 1049257856,
+      "messages": 6442,
       "models": [
         "claude-fable-5-2",
         "claude-haiku-5-5",
@@ -51,11 +51,11 @@
         "gpt-6.2-sol"
       ],
       "sources": {
-        "claude-code": 1098512975,
+        "claude-code": 1122342459,
         "codex": 755309
       },
       "source": "tools/count.py",
-      "updated": "2026-12-18"
+      "updated": "2026-12-21"
     },
     {
       "handle": "jcnossen",
@@ -92,12 +92,12 @@
     {
       "handle": "titojankowski",
       "month": "2026-12",
-      "total_tokens": 21239756932,
-      "input_tokens": 600558200,
-      "output_tokens": 195785039,
-      "cache_creation_input_tokens": 503190210,
-      "cache_read_input_tokens": 19940223483,
-      "messages": 178668,
+      "total_tokens": 21723206282,
+      "input_tokens": 643814062,
+      "output_tokens": 211748892,
+      "cache_creation_input_tokens": 509134506,
+      "cache_read_input_tokens": 20358508822,
+      "messages": 183006,
       "models": [
         "claude-fable-5-2",
         "claude-haiku-5-5",
@@ -113,11 +113,11 @@
         "gemini-4-neon-low"
       ],
       "sources": {
-        "agy": 10502258308,
-        "claude-code": 10737498624
+        "agy": 10908943377,
+        "claude-code": 10814262905
       },
       "source": "tools/count.py",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "note": "Swarm Rider raids: rival TEA builds + referee"
     }
   ]
