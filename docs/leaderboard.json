@@ -18,43 +18,44 @@
     {
       "handle": "eugeneotto",
       "month": "2026-12",
-      "total_tokens": 116107365,
-      "input_tokens": 2592980,
-      "output_tokens": 219361,
+      "total_tokens": 128419396,
+      "input_tokens": 2822063,
+      "output_tokens": 239627,
       "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 113295024,
-      "messages": 923,
+      "cache_read_input_tokens": 125357706,
+      "messages": 1029,
       "models": [
         "codex-auto-review",
         "gpt-6.2-sol",
         "gpt-6.3-astra"
       ],
       "sources": {
-        "codex": 116107365
+        "codex": 128419396
       },
       "source": "tools/count.py",
-      "updated": "2026-12-30"
+      "updated": "2026-12-31"
     },
     {
       "handle": "RP-Jam",
       "month": "2026-12",
-      "total_tokens": 1182675351,
-      "input_tokens": 14458,
-      "output_tokens": 7809622,
-      "cache_creation_input_tokens": 69533466,
-      "cache_read_input_tokens": 1105317805,
-      "messages": 6783,
+      "total_tokens": 1217087059,
+      "input_tokens": 14790,
+      "output_tokens": 7887173,
+      "cache_creation_input_tokens": 70849590,
+      "cache_read_input_tokens": 1138335506,
+      "messages": 6916,
       "models": [
         "claude-fable-5-2",
         "claude-haiku-5-5",
         "claude-opus-5-5",
+        "claude-opus-5-6",
         "claude-sonnet-5-5"
       ],
       "sources": {
-        "claude-code": 1182675351
+        "claude-code": 1217087059
       },
       "source": "tools/count.py",
-      "updated": "2026-12-29"
+      "updated": "2026-12-31"
     },
     {
       "handle": "jcnossen",

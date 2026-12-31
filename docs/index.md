@@ -11,7 +11,7 @@ _Updated 2026-12-31._
 | 1 | [titojankowski](https://github.com/titojankowski) | 28.6B | Squad Rider | claude-code agy |
 | 2 | [jcnossen](https://github.com/jcnossen) | 12.7B | Squad Rider | claude-code agy codex |
 | 3 | [RP-Jam](https://github.com/RP-Jam) | 1.2B | Tadpole Rider | claude-code |
-| 4 | [eugeneotto](https://github.com/eugeneotto) | 116.1M | Tadpole Rider | codex |
+| 4 | [eugeneotto](https://github.com/eugeneotto) | 128.4M | Tadpole Rider | codex |
 
 Paste this in a terminal to join. Your number updates by itself.
 
