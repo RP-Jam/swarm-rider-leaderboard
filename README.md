@@ -25,11 +25,11 @@ One coding agent kept busy all working hours uses about 1 to 2B tokens a month, 
 <!-- board:start -->
 ### December 2026
 
-_Updated 2026-12-31._
+_Updated 2027-01-01._
 
 | # | Rider | Tokens | Level | Tools |
 |--:|---|--:|---|---|
-| 1 | [titojankowski](https://github.com/titojankowski) | 28.6B | Squad Rider | claude-code agy |
+| 1 | [titojankowski](https://github.com/titojankowski) | 29.1B | Squad Rider | claude-code agy |
 | 2 | [jcnossen](https://github.com/jcnossen) | 12.7B | Squad Rider | claude-code agy codex |
 | 3 | [RP-Jam](https://github.com/RP-Jam) | 1.2B | Tadpole Rider | claude-code |
 | 4 | [eugeneotto](https://github.com/eugeneotto) | 128.4M | Tadpole Rider | codex |
